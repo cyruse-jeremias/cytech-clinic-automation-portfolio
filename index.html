@@ -1,0 +1,510 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#06111f" />
+  <meta name="description" content="Cy-TECH VA portfolio case study: an end-to-end veterinary clinic operations automation connecting online booking, client self-service, staff operations, inventory, notifications, and revenue reporting." />
+  <meta property="og:title" content="Cy-TECH VA | Clinic Operations Automation" />
+  <meta property="og:description" content="From appointment booking to revenue reporting — one connected clinic operations system." />
+  <meta property="og:image" content="assets/og-cover.jpg" />
+  <title>Cy-TECH VA | Clinic Operations Automation</title>
+  <link rel="icon" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Oxanium:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="config.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="page-noise" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <nav class="nav-shell" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Cy-TECH VA home">
+        <img src="assets/cytech-symbol.webp" alt="" />
+        <span><strong>CY-TECH</strong><small>VA • AUTOMATION SYSTEMS</small></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#problems">Problems</a>
+        <a href="#system">System</a>
+        <a href="#case-study">Case Study</a>
+        <a href="#integrations">Integrations</a>
+        <a href="#video">Walkthrough</a>
+        <a class="nav-cta" href="#contact">Discuss a Workflow</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section-grid" aria-labelledby="hero-title">
+      <div class="hero-orbit orbit-one" aria-hidden="true"></div>
+      <div class="hero-orbit orbit-two" aria-hidden="true"></div>
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="status-dot"></span> HEALTHCARE & CLINIC AUTOMATION SPECIALIST</div>
+        <h1 id="hero-title">From appointment booking to revenue reporting—<em>one connected clinic operations system.</em></h1>
+        <p class="hero-lead">I design practical automation around the way clinics already work: helping reduce booking errors, repetitive staff tasks, disconnected records, delayed inventory updates, and revenue blind spots.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#case-study">Explore the Case Study <span>↘</span></a>
+          <button class="btn btn-ghost js-open-video" type="button">Watch System Walkthrough <span>▶</span></button>
+        </div>
+        <div class="hero-proof" aria-label="Core system outcomes">
+          <div><strong>Client-ready</strong><span>Booking and self-service pages</span></div>
+          <div><strong>Staff-friendly</strong><span>Simple portal, less backend work</span></div>
+          <div><strong>Operations-aware</strong><span>Inventory, revenue, alerts, logs</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal" data-delay="120">
+        <div class="visual-halo" aria-hidden="true"></div>
+        <div class="profile-frame">
+          <div class="profile-backdrop"></div>
+          <img src="assets/profile.webp" alt="Cyruse Jeremias, Healthcare and Clinic Automation Specialist" />
+          <div class="profile-label">
+            <span>CYRUSE JEREMIAS</span>
+            <small>n8n • GoHighLevel • Operations Automation</small>
+          </div>
+        </div>
+        <button class="float-card card-workflow js-lightbox" data-image="assets/workflow-booking.webp" data-title="Custom Website Booking Workflow" data-workflow="booking" type="button">
+          <span class="mini-tag">ORCHESTRATION</span>
+          <strong>n8n workflow logic</strong>
+          <small>Validation → records → calendar → notifications</small>
+        </button>
+        <button class="float-card card-dashboard js-lightbox" data-image="assets/revenue-dashboard.webp" data-title="Revenue Dashboard" type="button">
+          <span class="mini-tag">VISIBILITY</span>
+          <strong>Revenue reporting</strong>
+          <small>Paid, expected, add-on, weekly and monthly views</small>
+        </button>
+        <div class="signal-pill signal-one">● Live workflow status</div>
+        <div class="signal-pill signal-two">↻ Connected records</div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Platforms and technologies">
+      <div class="ticker">
+        <span>n8n</span><i></i><span>GOHIGHLEVEL</span><i></i><span>WEBHOOKS</span><i></i><span>GOOGLE WORKSPACE</span><i></i><span>SLACK</span><i></i><span>HTML / CSS / JAVASCRIPT</span><i></i><span>OPERATIONS DESIGN</span>
+        <span aria-hidden="true">n8n</span><i aria-hidden="true"></i><span aria-hidden="true">GOHIGHLEVEL</span><i aria-hidden="true"></i><span aria-hidden="true">WEBHOOKS</span><i aria-hidden="true"></i><span aria-hidden="true">GOOGLE WORKSPACE</span><i aria-hidden="true"></i><span aria-hidden="true">SLACK</span><i aria-hidden="true"></i><span aria-hidden="true">HTML / CSS / JAVASCRIPT</span><i aria-hidden="true"></i><span aria-hidden="true">OPERATIONS DESIGN</span>
+      </div>
+    </section>
+
+    <section class="section section-pad" id="problems">
+      <div class="section-heading reveal">
+        <span class="eyebrow">THE OPERATIONAL REALITY</span>
+        <h2>When every task lives in a different place, your team becomes the integration.</h2>
+        <p>These are not “software problems.” They are daily operational friction points that consume staff time, create inconsistent client experiences, and make it harder to see what is happening across the business.</p>
+      </div>
+
+      <div class="problem-grid">
+        <article class="problem-card reveal">
+          <span class="problem-number">01</span>
+          <h3>Appointment requests arrive from multiple channels.</h3>
+          <p>Website visitors, Facebook followers, Instagram users, ad leads, or walk-in inquiries may all start in different places—but staff still have to retype details and check schedules manually.</p>
+          <div class="solution-line"><b>Automation response</b><span>One shareable booking path with the same validation and record creation behind it.</span></div>
+        </article>
+        <article class="problem-card reveal" data-delay="80">
+          <span class="problem-number">02</span>
+          <h3>Clients call just to reschedule or confirm basic details.</h3>
+          <p>Every simple change becomes another staff interruption, while appointment details may be updated in one tool but missed in another.</p>
+          <div class="solution-line"><b>Automation response</b><span>Secure client self-service that rechecks clinic rules, updates connected records, and sends revised confirmations.</span></div>
+        </article>
+        <article class="problem-card reveal" data-delay="160">
+          <span class="problem-number">03</span>
+          <h3>Add-ons, payments, and stock updates happen after the fact.</h3>
+          <p>Clinic items may be sold during a visit, but inventory, line items, revenue, and internal alerts are updated separately—or not at all.</p>
+          <div class="solution-line"><b>Automation response</b><span>One staff action can update payment status, create line items, deduct stock, and trigger low-stock alerts.</span></div>
+        </article>
+        <article class="problem-card reveal" data-delay="240">
+          <span class="problem-number">04</span>
+          <h3>Management sees reports only after someone cleans the data.</h3>
+          <p>When appointment status, expected revenue, paid revenue, cancellations, and add-on sales are disconnected, reporting becomes a manual reconstruction exercise.</p>
+          <div class="solution-line"><b>Automation response</b><span>Connected operational records feed a dashboard that reflects the workflow, not a separate reporting process.</span></div>
+        </article>
+      </div>
+
+      <div class="channel-panel reveal">
+        <div class="channel-copy">
+          <span class="eyebrow">MEET CLIENTS WHERE THEY ALREADY ARE</span>
+          <h3>One booking experience can be linked from your website, social channels, ads, or QR codes.</h3>
+          <p>The source can change. The operational process behind it stays consistent—schedule validation, conflict checks, record creation, confirmations, and staff notifications.</p>
+        </div>
+        <div class="channel-map" aria-label="Possible client entry points">
+          <span>Website CTA</span><span>Facebook Page</span><span>Instagram Bio</span><span>Google Business Profile</span><span>Paid Ad</span><span>QR Code</span>
+          <div class="channel-core">BOOKING<br />WORKFLOW</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section system-section" id="system">
+      <div class="section-heading reveal">
+        <span class="eyebrow">THE OPERATING MODEL</span>
+        <h2>A connected workflow—not a collection of isolated automations.</h2>
+        <p>n8n coordinates the business logic between client-facing pages, staff tools, records, calendars, notifications, inventory, and reporting. Each workflow has a clear operational responsibility, making the system easier to maintain and extend.</p>
+      </div>
+
+      <div class="architecture reveal" role="img" aria-label="Architecture diagram showing client channels and staff portal connected through n8n to data, calendar, email, Slack, inventory, logs, and reporting">
+        <svg class="arch-lines" viewBox="0 0 1200 700" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="lineGradient" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#26e0d3"/><stop offset="1" stop-color="#4c7dff"/></linearGradient>
+          </defs>
+          <path d="M215 155 C420 155 420 330 560 330" />
+          <path d="M215 350 C420 350 420 350 560 350" />
+          <path d="M215 545 C420 545 420 370 560 370" />
+          <path d="M640 350 C790 350 790 110 980 110" />
+          <path d="M640 350 C790 350 790 230 980 230" />
+          <path d="M640 350 C790 350 790 350 980 350" />
+          <path d="M640 350 C790 350 790 470 980 470" />
+          <path d="M640 350 C790 350 790 590 980 590" />
+        </svg>
+        <div class="arch-node client-node node-a"><small>CLIENT ENTRY</small><strong>Website & Social Links</strong><span>One shareable booking experience</span></div>
+        <div class="arch-node client-node node-b"><small>CLIENT SELF-SERVICE</small><strong>Reschedule / Cancel</strong><span>Secure token-based requests</span></div>
+        <div class="arch-node client-node node-c"><small>STAFF OPERATIONS</small><strong>Management Portal</strong><span>Lookup, payment, add-ons, notes</span></div>
+        <div class="arch-core">
+          <div class="core-ring"></div><div class="core-ring ring-two"></div>
+          <span>ORCHESTRATION</span><strong>n8n</strong><small>Rules • validation • routing • safeguards</small>
+        </div>
+        <div class="arch-node output-node node-d"><small>DATA LAYER</small><strong>Structured Records</strong><span>Clients, pets, appointments, revenue</span></div>
+        <div class="arch-node output-node node-e"><small>SCHEDULING</small><strong>Google Calendar</strong><span>Conflict-aware appointment updates</span></div>
+        <div class="arch-node output-node node-f"><small>COMMUNICATION</small><strong>Email & Alerts</strong><span>Confirmations, reminders, Slack</span></div>
+        <div class="arch-node output-node node-g"><small>OPERATIONS</small><strong>Inventory & Line Items</strong><span>Stock deduction and low-stock checks</span></div>
+        <div class="arch-node output-node node-h"><small>VISIBILITY</small><strong>Logs & Dashboard</strong><span>Audit trail and revenue reporting</span></div>
+      </div>
+
+      <div class="architecture-actions reveal">
+        <button class="btn btn-ghost js-lightbox" data-image="assets/workflow-booking.webp" data-title="Custom Website Booking Workflow" data-workflow="booking" type="button">View Booking Workflow</button>
+        <button class="btn btn-ghost js-lightbox" data-image="assets/workflow-client.webp" data-title="Client Appointment Management Workflow" data-workflow="client" type="button">View Client Management Workflow</button>
+        <button class="btn btn-ghost js-lightbox" data-image="assets/workflow-staff.webp" data-title="Staff Management Workflow" data-workflow="staff" type="button">View Staff Workflow</button>
+      </div>
+    </section>
+
+    <section class="section section-pad" id="case-study">
+      <div class="case-intro reveal">
+        <div>
+          <span class="eyebrow">FEATURED CASE STUDY</span>
+          <h2>Paws & Care Veterinary Clinic Operations Automation</h2>
+        </div>
+        <p>A production-style demo showing how one appointment can move through client booking, communication, staff processing, inventory, payment, and reporting without forcing the team to update every tool manually.</p>
+      </div>
+
+      <div class="outcome-bar reveal">
+        <div><span>01</span><strong>Reduce manual handoffs</strong><small>Data moves with the workflow</small></div>
+        <div><span>02</span><strong>Protect the schedule</strong><small>Hours, lunch, and conflict checks</small></div>
+        <div><span>03</span><strong>Make staff actions count</strong><small>One update triggers connected actions</small></div>
+        <div><span>04</span><strong>Improve operational visibility</strong><small>Logs, inventory, and revenue reporting</small></div>
+      </div>
+
+      <div class="journey-shell reveal">
+        <div class="journey-tabs" role="tablist" aria-label="Automation journey">
+          <button class="journey-tab active" role="tab" aria-selected="true" data-step="booking">1. Booking</button>
+          <button class="journey-tab" role="tab" aria-selected="false" data-step="selfservice">2. Self-Service</button>
+          <button class="journey-tab" role="tab" aria-selected="false" data-step="staff">3. Staff Portal</button>
+          <button class="journey-tab" role="tab" aria-selected="false" data-step="inventory">4. Inventory</button>
+          <button class="journey-tab" role="tab" aria-selected="false" data-step="reporting">5. Reporting</button>
+        </div>
+        <div class="journey-content">
+          <button class="journey-image js-lightbox" data-image="assets/booking-page.webp" data-title="Custom Online Booking Page" type="button">
+            <img id="journey-image" src="assets/booking-page.webp" alt="Custom online veterinary appointment booking page" />
+            <span>Click to enlarge ↗</span>
+          </button>
+          <div class="journey-copy" id="journey-copy">
+            <span class="eyebrow" id="journey-eyebrow">CLIENT ENTRY</span>
+            <h3 id="journey-title">A cleaner booking experience with the operational rules built in.</h3>
+            <p id="journey-body">The client completes one branded form. Behind the scenes, the workflow checks clinic availability, protects weekends and lunch hours, prevents calendar conflicts, and creates connected records only after the request is valid.</p>
+            <ul id="journey-benefits">
+              <li>Reduce back-and-forth schedule checking</li>
+              <li>Keep appointment details consistent across connected tools</li>
+              <li>Use the same booking link on a website, social profile, ad, or QR code</li>
+            </ul>
+            <div class="journey-proof" id="journey-proof">Proof shown: custom booking page, schedule protection, conflict handling, successful appointment creation.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="proof-grid">
+        <button class="proof-card large js-lightbox reveal" data-image="assets/weekend-protection.webp" data-title="Weekend Booking Protection" type="button">
+          <img src="assets/weekend-protection.webp" alt="Weekend booking validation message" loading="lazy" />
+          <span><small>SCHEDULE SAFEGUARD</small><strong>Weekend protection</strong><em>Requests are validated before records are created.</em></span>
+        </button>
+        <button class="proof-card js-lightbox reveal" data-delay="80" data-image="assets/lunch-protection.webp" data-title="Lunch-Break Booking Protection" type="button">
+          <img src="assets/lunch-protection.webp" alt="Lunch-break booking validation message" loading="lazy" />
+          <span><small>OPERATING HOURS</small><strong>Lunch-break protection</strong><em>Clinic rules are applied consistently.</em></span>
+        </button>
+        <button class="proof-card js-lightbox reveal" data-delay="160" data-image="assets/confirmation-email.webp" data-title="Appointment Confirmation Email" type="button">
+          <img src="assets/confirmation-email.webp" alt="Automated appointment confirmation email" loading="lazy" />
+          <span><small>CLIENT COMMUNICATION</small><strong>Automatic confirmation</strong><em>Details and self-service links are sent immediately.</em></span>
+        </button>
+      </div>
+    </section>
+
+    <section class="section operations-section">
+      <div class="section-heading reveal">
+        <span class="eyebrow">THE STAFF EXPERIENCE</span>
+        <h2>The automation can be complex behind the scenes while staying simple for the people using it.</h2>
+        <p>Staff should not need to open n8n, edit multiple spreadsheets, or remember a chain of follow-up tasks. The portal turns the workflow into a guided operational action.</p>
+      </div>
+
+      <div class="portal-showcase reveal">
+        <div class="portal-device">
+          <div class="browser-bar"><i></i><i></i><i></i><span>Staff Management Portal</span></div>
+          <img src="assets/add-charges.webp" alt="Staff management portal showing appointment, payment, and add-on item updates" loading="lazy" />
+        </div>
+        <div class="portal-copy">
+          <span class="eyebrow">ONE STAFF UPDATE</span>
+          <h3>Complete the visit, record payment, add clinic items, and let the workflow handle the connected updates.</h3>
+          <div class="trigger-stack">
+            <div><span>01</span><p><b>Appointment status</b> moves to completed.</p></div>
+            <div><span>02</span><p><b>Payment status and method</b> update the revenue record.</p></div>
+            <div><span>03</span><p><b>Clinic add-ons</b> create line items and recalculate the total.</p></div>
+            <div><span>04</span><p><b>Inventory</b> is deducted and checked against the reorder level.</p></div>
+            <div><span>05</span><p><b>Slack and logs</b> capture the operational outcome.</p></div>
+          </div>
+          <button class="text-link js-lightbox" data-image="assets/duplicate-protection.webp" data-title="Duplicate Transaction Protection" type="button">View duplicate-transaction safeguard →</button>
+        </div>
+      </div>
+
+      <div class="alert-row">
+        <button class="alert-card js-lightbox reveal" data-image="assets/slack-booking.webp" data-title="New Booking Alert" type="button"><img src="assets/slack-booking.webp" alt="Slack new booking notification" loading="lazy" /><span><b>New booking alert</b><small>Staff receives the Booking ID and key details.</small></span></button>
+        <button class="alert-card js-lightbox reveal" data-delay="90" data-image="assets/slack-status.webp" data-title="Appointment Status Update" type="button"><img src="assets/slack-status.webp" alt="Slack appointment status update" loading="lazy" /><span><b>Status update</b><small>Operational changes are visible without opening the database.</small></span></button>
+        <button class="alert-card js-lightbox reveal" data-delay="180" data-image="assets/slack-low-stock.webp" data-title="Low Stock Alert" type="button"><img src="assets/slack-low-stock.webp" alt="Slack low stock notification" loading="lazy" /><span><b>Low-stock alert</b><small>Reorder risk is surfaced when the transaction happens.</small></span></button>
+      </div>
+    </section>
+
+    <section class="section data-section">
+      <div class="data-copy reveal">
+        <span class="eyebrow">ONE CONNECTED SOURCE OF TRUTH</span>
+        <h2>Every record should explain what happened—not create more reconciliation work.</h2>
+        <p>Clients, pets, appointments, line items, inventory, revenue, and workflow logs are structured as connected operational records. The demo uses Google Sheets as the data layer, but the workflow logic is designed so the backend can be extended or replaced when supported integration access is available.</p>
+        <div class="data-points">
+          <div><b>Structured IDs</b><span>Keep related records traceable across workflows.</span></div>
+          <div><b>Expected vs. paid value</b><span>Separate appointment potential from collected revenue.</span></div>
+          <div><b>Line-item detail</b><span>Track add-on sales without hiding them inside a single total.</span></div>
+          <div><b>Workflow logs</b><span>See successful actions and support troubleshooting.</span></div>
+        </div>
+      </div>
+      <div class="data-stack reveal" data-delay="120">
+        <button class="data-card data-a js-lightbox" data-image="assets/appointments-db.webp" data-title="Appointments Database" type="button"><img src="assets/appointments-db.webp" alt="Appointments database" loading="lazy" /><span>APPOINTMENTS</span></button>
+        <button class="data-card data-b js-lightbox" data-image="assets/inventory-db.webp" data-title="Inventory Database" type="button"><img src="assets/inventory-db.webp" alt="Inventory database" loading="lazy" /><span>INVENTORY</span></button>
+        <button class="data-card data-c js-lightbox" data-image="assets/logs-db.webp" data-title="Workflow Logs" type="button"><img src="assets/logs-db.webp" alt="Workflow logs database" loading="lazy" /><span>WORKFLOW LOGS</span></button>
+      </div>
+    </section>
+
+    <section class="section dashboard-section">
+      <div class="dashboard-shell reveal">
+        <div class="dashboard-copy">
+          <span class="eyebrow">OPERATIONAL VISIBILITY</span>
+          <h2>Reporting that follows the workflow.</h2>
+          <p>The dashboard turns connected appointment and transaction records into an operational view of paid revenue, expected value, cancellations, add-on performance, weekly trends, monthly comparisons, and top-selling items.</p>
+          <ul>
+            <li>See what has been collected versus what remains expected.</li>
+            <li>Separate service revenue from clinic-item add-ons.</li>
+            <li>Identify sales trends and top-performing add-on items.</li>
+            <li>Use the same workflow data instead of rebuilding reports manually.</li>
+          </ul>
+          <button class="btn btn-primary js-lightbox" data-image="assets/revenue-dashboard.webp" data-title="Revenue Dashboard" type="button">View Full Dashboard ↗</button>
+        </div>
+        <button class="dashboard-frame js-lightbox" data-image="assets/revenue-dashboard.webp" data-title="Revenue Dashboard" type="button">
+          <img src="assets/revenue-dashboard.webp" alt="Revenue dashboard with paid, expected, cancelled, add-on, weekly, monthly, category, and top-item reporting" loading="lazy" />
+          <span>Click to inspect the dashboard</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="section section-pad safeguards-section">
+      <div class="section-heading reveal">
+        <span class="eyebrow">RELIABILITY IS PART OF THE BUILD</span>
+        <h2>Automation should prevent avoidable errors—not move them faster.</h2>
+        <p>The workflow includes operational guardrails so invalid requests, duplicate transactions, schedule conflicts, and incomplete updates are handled deliberately.</p>
+      </div>
+      <div class="safeguard-grid">
+        <article class="reveal"><span>⌁</span><h3>Operating-hours validation</h3><p>Requests are checked against clinic rules before an appointment is created.</p></article>
+        <article class="reveal" data-delay="50"><span>↯</span><h3>Calendar conflict checks</h3><p>Availability is verified against the connected schedule to reduce double bookings.</p></article>
+        <article class="reveal" data-delay="100"><span>⌾</span><h3>Secure management tokens</h3><p>Client rescheduling and cancellation use a Booking ID plus a unique access token.</p></article>
+        <article class="reveal" data-delay="150"><span>⧉</span><h3>Duplicate protection</h3><p>Repeated staff submissions are checked before duplicate charges or line items are created.</p></article>
+        <article class="reveal" data-delay="200"><span>▦</span><h3>Inventory availability checks</h3><p>Stock logic runs with the transaction and can surface reorder risk immediately.</p></article>
+        <article class="reveal" data-delay="250"><span>↺</span><h3>Workflow logs</h3><p>Key actions are recorded to support visibility, QA, and troubleshooting.</p></article>
+      </div>
+    </section>
+
+    <section class="section integrations-section" id="integrations">
+      <div class="section-heading reveal">
+        <span class="eyebrow">BUILT AROUND YOUR EXISTING TECH STACK</span>
+        <h2>Keep the tools that already work. Automate the gaps between them.</h2>
+        <p>This demo uses Google Sheets as the operational data layer and Gmail as the primary client communication channel. The architecture is not limited to those tools.</p>
+      </div>
+
+      <div class="integration-stage reveal">
+        <div class="current-stack">
+          <small>CURRENT DEMO STACK</small>
+          <div class="stack-chip">Custom Booking Page</div>
+          <div class="stack-chip">Google Sheets</div>
+          <div class="stack-chip">Google Calendar</div>
+          <div class="stack-chip">Gmail</div>
+          <div class="stack-chip">Slack</div>
+          <div class="stack-chip">Staff Portal</div>
+        </div>
+        <div class="integration-core"><span>WORKFLOW<br />ORCHESTRATION</span><strong>n8n</strong><i></i></div>
+        <div class="expansion-stack">
+          <small>SUPPORTED EXPANSION PATHS</small>
+          <div class="stack-chip dashed">Existing CRM</div>
+          <div class="stack-chip dashed">Practice-Management Platform</div>
+          <div class="stack-chip dashed">SMS / Business Messaging</div>
+          <div class="stack-chip dashed">Payment System</div>
+          <div class="stack-chip dashed">External Database</div>
+          <div class="stack-chip dashed">Reporting / BI Tools</div>
+        </div>
+      </div>
+
+      <div class="integration-copy reveal">
+        <p class="integration-main">The system can also be connected to an existing CRM, practice-management platform, SMS provider, payment system, external database, or reporting tool when the required API, webhook, platform permission, or supported integration is available.</p>
+        <div class="integration-benefits">
+          <div><b>CRM</b><span>Sync clients, appointment activity, lifecycle stages, and follow-up workflows.</span></div>
+          <div><b>Practice management</b><span>Pass supported appointment or operational data into the platform the clinic already uses.</span></div>
+          <div><b>SMS & messaging</b><span>Add confirmations, reminders, reschedule notices, and staff alerts through an approved provider.</span></div>
+          <div><b>Payments</b><span>Connect payment events to appointment status, revenue records, receipts, and notifications.</span></div>
+          <div><b>External databases</b><span>Replace or extend Sheets without rebuilding the entire client and staff experience.</span></div>
+          <div><b>Reporting</b><span>Route workflow data into accounting, analytics, or business-intelligence systems.</span></div>
+        </div>
+        <small class="integration-note">Integration scope depends on available API access, platform permissions, security requirements, and supported endpoints.</small>
+      </div>
+    </section>
+
+    <section class="section video-section" id="video">
+      <div class="video-shell reveal">
+        <button class="video-poster js-open-video" type="button" aria-label="Open full technical walkthrough">
+          <img src="assets/video-poster.webp" alt="Video cover for the Paws and Care veterinary clinic automation walkthrough" loading="lazy" />
+          <span class="play-button">▶</span>
+          <span class="video-duration">FULL TECHNICAL CASE STUDY • ENGLISH CAPTIONS</span>
+        </button>
+        <div class="video-copy">
+          <span class="eyebrow">SEE THE COMPLETE SYSTEM IN ACTION</span>
+          <h2>Follow one appointment from booking through staff processing, inventory, payment, and reporting.</h2>
+          <p>The walkthrough shows the actual client experience, workflow behavior, connected records, staff portal, alerts, safeguards, and reporting—not just a slideshow of automation features.</p>
+          <div class="video-chapters">
+            <span>Booking validation</span><span>Client self-service</span><span>Database verification</span><span>Staff portal</span><span>Inventory & revenue</span>
+          </div>
+          <button class="btn btn-primary js-open-video" type="button">Watch Full Walkthrough <span>▶</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section ghl-section">
+      <div class="ghl-card reveal">
+        <div class="ghl-glow" aria-hidden="true"></div>
+        <div class="ghl-visual-column">
+          <a class="ghl-preview js-ghl-link" href="https://cyruse-jeremias.github.io/Portfolio/#home" target="_blank" rel="noopener" aria-label="Explore the complete GoHighLevel healthcare CRM system build">
+            <div class="ghl-preview-topline">
+              <span>COMPLETE SYSTEM BUILD</span>
+              <span>LIVE GHL PROJECT ↗</span>
+            </div>
+            <div class="ghl-preview-frame">
+              <img src="assets/ghl-complete-system-build.webp" alt="Complete GoHighLevel healthcare CRM system build showing patient pipeline, AI receptionist, reminders, no-show recovery, review routing, booking calendar, and follow-up automation" loading="lazy" />
+              <div class="ghl-preview-caption">
+                <strong>Explore the complete patient-journey system</strong>
+                <small>Pipeline • AI Receptionist • Booking • Reminders • Recovery • Reviews • Retention</small>
+              </div>
+            </div>
+          </a>
+          <div class="ghl-flow" aria-label="GoHighLevel patient journey capabilities">
+            <span>AI Receptionist</span><i>→</i><span>Booking</span><i>→</i><span>Reminders</span><i>→</i><span>No-Show Recovery</span><i>→</i><span>Review & Retention</span>
+          </div>
+        </div>
+        <div class="ghl-copy">
+          <span class="eyebrow">RELATED HEALTHCARE CRM PROJECT</span>
+          <h2>Need lead nurturing, AI receptionist, appointment reminders, no-show recovery, reviews, and retention?</h2>
+          <p>Explore my separate GoHighLevel healthcare CRM project. It focuses on the patient journey and front-office communication, while this n8n case study focuses on connected clinic operations.</p>
+          <a class="btn btn-ghost js-ghl-link" href="https://cyruse-jeremias.github.io/Portfolio/#home" target="_blank" rel="noopener">Explore the GoHighLevel Project ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-section">
+      <div class="about-card reveal">
+        <div class="about-photo"><img src="assets/profile.webp" alt="Cyruse Jeremias" loading="lazy" /></div>
+        <div class="about-copy">
+          <span class="eyebrow">WHY WORK WITH ME</span>
+          <h2>I build with the workflow in mind—not just the tool.</h2>
+          <p>My background spans healthcare operations, customer support, billing, documentation, troubleshooting, and remote client communication. That experience helps me translate real operational pain points into systems that are practical for clients, staff, and management.</p>
+          <div class="about-tags"><span>8+ years customer operations</span><span>Healthcare support background</span><span>Client-facing communication</span><span>Process documentation</span><span>QA & troubleshooting</span><span>Remote collaboration</span></div>
+          <a class="text-link" href="assets/Cyruse_Jeremias_Automation_Specialist_Resume.pdf" download>Download Resume →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="contact-card reveal">
+        <div class="contact-copy">
+          <span class="eyebrow">LET'S MAP THE WORKFLOW</span>
+          <h2>Already using a CRM, booking platform, or practice-management system?</h2>
+          <p>I design automation around the tools and processes your team already uses—connecting the gaps instead of forcing unnecessary platform replacements.</p>
+          <div class="contact-actions">
+            <a class="btn btn-primary js-email-link" href="mailto:Cyrusejeremias29@gmail.com?subject=Clinic%20Automation%20Project%20Inquiry">Discuss Your Current Workflow ↗</a>
+            <button class="btn btn-ghost js-copy-email" type="button">Copy Email Address</button>
+          </div>
+        </div>
+        <div class="contact-details">
+          <a href="mailto:Cyrusejeremias29@gmail.com"><small>EMAIL</small><strong>Cyrusejeremias29@gmail.com</strong></a>
+          <a href="tel:+639564432202"><small>PHONE</small><strong>+63 956 443 2202</strong></a>
+          <div><small>LOCATION</small><strong>Antipolo City, Philippines</strong></div>
+          <div><small>AVAILABILITY</small><strong>Remote • US/AU-friendly hours</strong></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="#top"><img src="assets/cytech-symbol.webp" alt="" /><span><strong>CY-TECH</strong><small>VA • AUTOMATION SYSTEMS</small></span></a>
+    <p>Healthcare & Clinic Automation Specialist • n8n Operations Automation • GoHighLevel CRM Systems</p>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <div class="modal" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <button class="modal-backdrop js-close-modal" type="button" aria-label="Close image preview"></button>
+    <div class="lightbox-panel" id="lightbox-panel" role="document">
+      <div class="modal-top">
+        <div><span class="eyebrow" id="lightbox-kicker">PROJECT PROOF</span><h2 id="lightbox-title">Project Screenshot</h2></div>
+        <button class="modal-close js-close-modal" type="button" aria-label="Close">×</button>
+      </div>
+      <div class="lightbox-content">
+        <div class="lightbox-stage"><img id="lightbox-image" src="assets/booking-page.webp" alt="" /></div>
+        <aside class="lightbox-details" id="lightbox-details" hidden>
+          <span class="workflow-detail-label">WHAT THIS WORKFLOW SOLVES</span>
+          <h3 id="lightbox-summary-title"></h3>
+          <p id="lightbox-description"></p>
+          <div class="workflow-flow-wrap">
+            <span class="workflow-detail-label">CONNECTED PROCESS</span>
+            <div class="workflow-flow" id="lightbox-flow"></div>
+          </div>
+          <div class="workflow-impact">
+            <span class="workflow-detail-label">OPERATIONAL BENEFITS</span>
+            <ul id="lightbox-benefits"></ul>
+          </div>
+          <div class="workflow-safeguard" id="lightbox-safeguard"></div>
+        </aside>
+      </div>
+      <p class="lightbox-hint">Use the close button or press Escape to return to the case study.</p>
+    </div>
+  </div>
+
+  <div class="modal" id="video-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="video-modal-title">
+    <button class="modal-backdrop js-close-video" type="button" aria-label="Close video"></button>
+    <div class="video-modal-panel" role="document">
+      <div class="modal-top"><div><span class="eyebrow">FULL TECHNICAL WALKTHROUGH</span><h2 id="video-modal-title">Paws & Care Clinic Operations Automation</h2></div><button class="modal-close js-close-video" type="button" aria-label="Close">×</button></div>
+      <div class="video-embed" id="video-embed">
+        <img src="assets/video-poster.webp" alt="Paws and Care automation walkthrough cover" />
+        <div class="video-pending" id="video-pending">
+          <strong>Video hosting link pending</strong>
+          <span>The technical walkthrough is temporarily unavailable. Please use the external video link or contact Cy-TECH VA.</span>
+        </div>
+      </div>
+      <div class="video-modal-footer"><span>Client booking → self-service → staff portal → inventory → payment → dashboard</span><a id="video-external" href="#" target="_blank" rel="noopener" hidden>Open video in a new tab ↗</a></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Email copied to clipboard.</div>
+</body>
+</html>
