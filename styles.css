@@ -464,3 +464,25 @@ h1,h2,h3,.brand strong,.profile-label span,.btn,.arch-node strong,.arch-core str
     min-height:0 !important;
   }
 }
+
+/* FINAL GHL MOBILE FIX — remove oversized preview block */
+@media (max-width: 760px){
+
+  .ghl-card > .ghl-visual-column{
+    display:none !important;
+  }
+
+  .ghl-card{
+    display:block !important;
+    height:auto !important;
+    min-height:0 !important;
+    padding:30px 20px !important;
+  }
+
+  .ghl-card > .ghl-copy{
+    display:block !important;
+    width:100% !important;
+    max-width:none !important;
+    margin:0 !important;
+  }
+}
