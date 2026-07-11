@@ -465,24 +465,43 @@ h1,h2,h3,.brand strong,.profile-label span,.btn,.arch-node strong,.arch-core str
   }
 }
 
-/* FINAL GHL MOBILE FIX — remove oversized preview block */
+/* FINAL GHL MOBILE FIX — keep preview and remove invisible spacer */
 @media (max-width: 760px){
 
+  .ghl-card > .ghl-glow{
+    position:absolute !important;
+    width:320px !important;
+    height:320px !important;
+    right:-170px !important;
+    top:-140px !important;
+    margin:0 !important;
+    pointer-events:none !important;
+  }
+
   .ghl-card > .ghl-visual-column{
-    display:none !important;
-  }
-
-  .ghl-card{
-    display:block !important;
-    height:auto !important;
-    min-height:0 !important;
-    padding:30px 20px !important;
-  }
-
-  .ghl-card > .ghl-copy{
-    display:block !important;
+    display:flex !important;
     width:100% !important;
     max-width:none !important;
     margin:0 !important;
+  }
+
+  .ghl-card{
+    display:flex !important;
+    flex-direction:column !important;
+    height:auto !important;
+    min-height:0 !important;
+    padding:30px 20px !important;
+    gap:28px !important;
+  }
+
+  .ghl-card > .ghl-copy{
+    order:1 !important;
+    width:100% !important;
+    max-width:none !important;
+    margin:0 !important;
+  }
+
+  .ghl-card > .ghl-visual-column{
+    order:2 !important;
   }
 }
