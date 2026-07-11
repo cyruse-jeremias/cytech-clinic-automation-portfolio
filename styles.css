@@ -230,3 +230,237 @@ h1,h2,h3,.brand strong,.profile-label span,.btn,.arch-node strong,.arch-core str
   .ghl-card > .ghl-copy{order:1!important;max-width:none!important;width:100%!important}
   .ghl-card > .ghl-visual-column{order:2!important;max-width:none!important;width:100%!important}
 }
+
+/* ==================================================
+   FINAL MOBILE RESPONSIVE FIX
+   ================================================== */
+
+@media (max-width: 760px){
+
+  /* Prevent hidden animated sections from leaving blank spaces */
+  .reveal{
+    opacity:1 !important;
+    transform:none !important;
+  }
+
+  /* ---------- HERO / PROFILE ---------- */
+
+  .hero{
+    min-height:auto !important;
+    padding:110px 16px 60px !important;
+    gap:38px !important;
+  }
+
+  .hero-visual{
+    position:relative !important;
+    min-height:0 !important;
+    height:auto !important;
+    display:flex !important;
+    flex-direction:column !important;
+    align-items:center !important;
+    gap:14px !important;
+    padding:0 !important;
+  }
+
+  .visual-halo,
+  .hero-orbit{
+    display:none !important;
+  }
+
+  .profile-frame{
+    position:relative !important;
+    left:auto !important;
+    top:auto !important;
+    transform:none !important;
+
+    width:min(100%, 340px) !important;
+    height:430px !important;
+
+    margin:0 auto !important;
+
+    border-radius:180px 180px 28px 28px !important;
+  }
+
+  .profile-frame img{
+    width:100% !important;
+    height:100% !important;
+
+    object-fit:cover !important;
+    object-position:center 18% !important;
+  }
+
+  .profile-label{
+    left:16px !important;
+    right:16px !important;
+    bottom:15px !important;
+  }
+
+  /* Move floating cards below the photo instead of covering the face */
+
+  .float-card{
+    position:relative !important;
+
+    left:auto !important;
+    right:auto !important;
+    top:auto !important;
+    bottom:auto !important;
+
+    width:min(100%, 340px) !important;
+
+    margin:0 auto !important;
+
+    animation:none !important;
+    transform:none !important;
+  }
+
+  .card-workflow,
+  .card-dashboard{
+    position:relative !important;
+
+    left:auto !important;
+    right:auto !important;
+    top:auto !important;
+    bottom:auto !important;
+  }
+
+  .signal-pill{
+    display:none !important;
+  }
+
+
+  /* ---------- GOHIGHLEVEL PROJECT ---------- */
+
+  .ghl-section{
+    padding:0 16px 60px !important;
+  }
+
+  .ghl-card{
+    display:flex !important;
+    flex-direction:column !important;
+
+    height:auto !important;
+    min-height:0 !important;
+
+    padding:28px 18px !important;
+    gap:26px !important;
+
+    border-radius:24px !important;
+  }
+
+  .ghl-copy,
+  .ghl-visual-column{
+    width:100% !important;
+    max-width:none !important;
+
+    margin:0 !important;
+  }
+
+  .ghl-preview{
+    width:100% !important;
+
+    height:auto !important;
+    min-height:0 !important;
+  }
+
+  .ghl-preview-frame{
+    width:100% !important;
+
+    height:320px !important;
+    min-height:0 !important;
+
+    overflow:hidden !important;
+  }
+
+  .ghl-preview-frame img{
+    display:block !important;
+
+    width:100% !important;
+    height:100% !important;
+
+    aspect-ratio:auto !important;
+
+    object-fit:cover !important;
+    object-position:center bottom !important;
+  }
+
+  .ghl-preview-caption{
+    position:relative !important;
+
+    left:auto !important;
+    right:auto !important;
+    bottom:auto !important;
+
+    margin:0 !important;
+
+    border-radius:0 !important;
+  }
+
+
+  /* ---------- ABOUT SECTION ---------- */
+
+  .about-section{
+    padding:0 16px 58px !important;
+  }
+
+  .about-card{
+    display:flex !important;
+    flex-direction:column !important;
+
+    height:auto !important;
+    min-height:0 !important;
+  }
+
+  .about-photo{
+    width:100% !important;
+
+    height:360px !important;
+    min-height:0 !important;
+  }
+
+  .about-photo img{
+    display:block !important;
+
+    width:100% !important;
+    height:100% !important;
+
+    object-fit:cover !important;
+    object-position:center 18% !important;
+  }
+
+  .about-copy{
+    padding:32px 20px !important;
+  }
+
+
+  /* ---------- CONTACT SECTION ---------- */
+
+  .contact-section{
+    padding:0 16px 65px !important;
+  }
+
+  .contact-card{
+    height:auto !important;
+    min-height:0 !important;
+
+    padding:30px 20px !important;
+    gap:28px !important;
+
+    border-radius:25px !important;
+  }
+
+
+  /* ---------- GENERAL MOBILE SPACING ---------- */
+
+  .section,
+  .section-pad,
+  .system-section,
+  .operations-section,
+  .integrations-section,
+  .video-section,
+  .dashboard-section,
+  .ghl-section,
+  .about-section,
+  .contact-section{
+    min-height:0 !important;
+  }
+}
