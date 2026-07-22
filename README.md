@@ -1,20 +1,25 @@
-# Cy-TECH VA — Paws & Care Portfolio V2
+# Cy-TECH VA — Clinic Automation Portfolio
 
-This build includes:
+Production-ready single-page portfolio for GitHub Pages. The case study includes:
 
 - Bunny Stream technical walkthrough embed
+- Zapier-powered AI Operations Assistant with approval-gated task execution
 - Updated Revenue Dashboard screenshot
 - Oxanium + IBM Plex Sans + JetBrains Mono technical typography
 - Workflow image modals with operational descriptions, connected steps, client benefits, and safeguards
 - Existing responsive layout, animated architecture, reveal effects, lightboxes, navigation, GHL portfolio link, resume download, and contact actions
 
-## Publish
+## GitHub Pages
 
-Upload the entire folder to your host and preserve the file structure. The Bunny Stream URL is already configured in `config.js`.
+Expected repository: `cytech-clinic-automation-portfolio`
 
-## Video settings
+Expected URL: `https://cyruse-jeremias.github.io/cytech-clinic-automation-portfolio/`
 
-The video player URL is stored in `config.js`. The Bunny player is configured for manual playback with sound available.
+Upload the contents of this folder directly to the repository root and preserve the file structure.
+
+## Configuration
+
+Approved Bunny Stream, GoHighLevel, email, and phone actions are stored in `config.js`.
 
 ## Main files
 
