@@ -5,9 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#06111f" />
   <meta name="description" content="Cy-TECH VA portfolio case study: an end-to-end veterinary clinic operations automation connecting online booking, client self-service, staff operations, inventory, notifications, and revenue reporting." />
+  <link rel="canonical" href="https://cyruse-jeremias.github.io/cytech-clinic-automation-portfolio/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://cyruse-jeremias.github.io/cytech-clinic-automation-portfolio/" />
   <meta property="og:title" content="Cy-TECH VA | Clinic Operations Automation" />
   <meta property="og:description" content="From appointment booking to revenue reporting — one connected clinic operations system." />
-  <meta property="og:image" content="assets/og-cover.jpg" />
+  <meta property="og:image" content="https://cyruse-jeremias.github.io/cytech-clinic-automation-portfolio/assets/og-cover.jpg" />
+  <meta property="og:image:width" content="1600" />
+  <meta property="og:image:height" content="900" />
+  <meta property="og:image:alt" content="Cy-TECH VA clinic operations automation portfolio" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Cy-TECH VA | Clinic Operations Automation" />
+  <meta name="twitter:description" content="From appointment booking to revenue reporting — one connected clinic operations system." />
+  <meta name="twitter:image" content="https://cyruse-jeremias.github.io/cytech-clinic-automation-portfolio/assets/og-cover.jpg" />
+  <meta name="twitter:image:alt" content="Cy-TECH VA clinic operations automation portfolio" />
   <title>Cy-TECH VA | Clinic Operations Automation</title>
   <link rel="icon" href="assets/favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -15,17 +26,17 @@
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Oxanium:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
   <script defer src="config.js"></script>
-  <script defer src="script.js"></script>
+  <script defer src="script.js?v=20260722"></script>
 </head>
-<body>
+<body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="page-noise" aria-hidden="true"></div>
   <div class="cursor-glow" aria-hidden="true"></div>
 
-  <header class="site-header" id="top">
+  <header class="site-header">
     <nav class="nav-shell" aria-label="Primary navigation">
       <a class="brand" href="#top" aria-label="Cy-TECH VA home">
-        <img src="assets/cytech-symbol.webp" alt="" />
+        <img src="assets/cytech-symbol.webp" alt="" width="722" height="636" />
         <span><strong>CY-TECH</strong><small>VA • AUTOMATION SYSTEMS</small></span>
       </a>
       <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation">
@@ -37,6 +48,7 @@
         <a href="#case-study">Case Study</a>
         <a href="#integrations">Integrations</a>
         <a href="#video">Walkthrough</a>
+        <a class="nav-aiops" href="#ai-operations">AI Operations</a>
         <a class="nav-cta" href="#contact">Discuss a Workflow</a>
       </div>
     </nav>
@@ -65,10 +77,10 @@
         <div class="visual-halo" aria-hidden="true"></div>
         <div class="profile-frame">
           <div class="profile-backdrop"></div>
-          <img src="assets/profile.webp" alt="Cyruse Jeremias, Healthcare and Clinic Automation Specialist" />
+          <img src="assets/profile.webp" alt="Cyruse Jeremias, Healthcare and Clinic Automation Specialist" width="1024" height="1536" decoding="async" fetchpriority="high" />
           <div class="profile-label">
             <span>CYRUSE JEREMIAS</span>
-            <small>n8n • GoHighLevel • Operations Automation</small>
+            <small>n8n • Zapier • GoHighLevel • Operations Automation</small>
           </div>
         </div>
         <button class="float-card card-workflow js-lightbox" data-image="assets/workflow-booking.webp" data-title="Custom Website Booking Workflow" data-workflow="booking" type="button">
@@ -88,8 +100,12 @@
 
     <section class="trust-strip" aria-label="Platforms and technologies">
       <div class="ticker">
-        <span>n8n</span><i></i><span>GOHIGHLEVEL</span><i></i><span>WEBHOOKS</span><i></i><span>GOOGLE WORKSPACE</span><i></i><span>SLACK</span><i></i><span>HTML / CSS / JAVASCRIPT</span><i></i><span>OPERATIONS DESIGN</span>
-        <span aria-hidden="true">n8n</span><i aria-hidden="true"></i><span aria-hidden="true">GOHIGHLEVEL</span><i aria-hidden="true"></i><span aria-hidden="true">WEBHOOKS</span><i aria-hidden="true"></i><span aria-hidden="true">GOOGLE WORKSPACE</span><i aria-hidden="true"></i><span aria-hidden="true">SLACK</span><i aria-hidden="true"></i><span aria-hidden="true">HTML / CSS / JAVASCRIPT</span><i aria-hidden="true"></i><span aria-hidden="true">OPERATIONS DESIGN</span>
+        <div class="ticker-group">
+          <span>n8n</span><i></i><span>ZAPIER</span><i></i><span>GOHIGHLEVEL</span><i></i><span>WEBHOOKS</span><i></i><span>GOOGLE WORKSPACE</span><i></i><span>SLACK</span><i></i><span>HTML / CSS / JAVASCRIPT</span><i></i><span>OPERATIONS DESIGN</span>
+        </div>
+        <div class="ticker-group" aria-hidden="true">
+          <span>n8n</span><i></i><span>ZAPIER</span><i></i><span>GOHIGHLEVEL</span><i></i><span>WEBHOOKS</span><i></i><span>GOOGLE WORKSPACE</span><i></i><span>SLACK</span><i></i><span>HTML / CSS / JAVASCRIPT</span><i></i><span>OPERATIONS DESIGN</span>
+        </div>
       </div>
     </section>
 
@@ -147,32 +163,74 @@
         <p>n8n coordinates the business logic between client-facing pages, staff tools, records, calendars, notifications, inventory, and reporting. Each workflow has a clear operational responsibility, making the system easier to maintain and extend.</p>
       </div>
 
-      <div class="architecture reveal" role="img" aria-label="Architecture diagram showing client channels and staff portal connected through n8n to data, calendar, email, Slack, inventory, logs, and reporting">
-        <svg class="arch-lines" viewBox="0 0 1200 700" preserveAspectRatio="none" aria-hidden="true">
-          <defs>
-            <linearGradient id="lineGradient" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#26e0d3"/><stop offset="1" stop-color="#4c7dff"/></linearGradient>
-          </defs>
-          <path d="M215 155 C420 155 420 330 560 330" />
-          <path d="M215 350 C420 350 420 350 560 350" />
-          <path d="M215 545 C420 545 420 370 560 370" />
-          <path d="M640 350 C790 350 790 110 980 110" />
-          <path d="M640 350 C790 350 790 230 980 230" />
-          <path d="M640 350 C790 350 790 350 980 350" />
-          <path d="M640 350 C790 350 790 470 980 470" />
-          <path d="M640 350 C790 350 790 590 980 590" />
-        </svg>
-        <div class="arch-node client-node node-a"><small>CLIENT ENTRY</small><strong>Website & Social Links</strong><span>One shareable booking experience</span></div>
-        <div class="arch-node client-node node-b"><small>CLIENT SELF-SERVICE</small><strong>Reschedule / Cancel</strong><span>Secure token-based requests</span></div>
-        <div class="arch-node client-node node-c"><small>STAFF OPERATIONS</small><strong>Management Portal</strong><span>Lookup, payment, add-ons, notes</span></div>
-        <div class="arch-core">
-          <div class="core-ring"></div><div class="core-ring ring-two"></div>
-          <span>ORCHESTRATION</span><strong>n8n</strong><small>Rules • validation • routing • safeguards</small>
+      <div class="ecosystem reveal" role="img" aria-label="Connected clinic operations ecosystem. Website and social links, client self-service, the staff portal, and live Google Workspace data connect to n8n, Zapier, and GoHighLevel. The automation layer connects to structured records, CRM workflows, messaging and alerts, operational tasks, audit logs, and revenue reporting.">
+        <div class="ecosystem-gridglow" aria-hidden="true"></div>
+
+        <div class="ecosystem-column ecosystem-inputs">
+          <span class="ecosystem-column-label">INPUTS + STAFF INTERFACES</span>
+          <article class="ecosystem-node">
+            <span class="node-port" aria-hidden="true"></span>
+            <small>CLIENT ENTRY</small><strong>Website & Social Links</strong><span>One shareable booking experience</span>
+          </article>
+          <article class="ecosystem-node">
+            <span class="node-port" aria-hidden="true"></span>
+            <small>CLIENT SELF-SERVICE</small><strong>Reschedule / Cancel</strong><span>Secure token-based requests</span>
+          </article>
+          <article class="ecosystem-node">
+            <span class="node-port" aria-hidden="true"></span>
+            <small>STAFF OPERATIONS</small><strong>Management Portal</strong><span>Lookup, payment, add-ons, notes</span>
+          </article>
+          <article class="ecosystem-node">
+            <span class="node-port" aria-hidden="true"></span>
+            <small>LIVE DATA SOURCES</small><strong>Sheets, Calendar & Forms</strong><span>Appointments, inventory, revenue, intake</span>
+          </article>
         </div>
-        <div class="arch-node output-node node-d"><small>DATA LAYER</small><strong>Structured Records</strong><span>Clients, pets, appointments, revenue</span></div>
-        <div class="arch-node output-node node-e"><small>SCHEDULING</small><strong>Google Calendar</strong><span>Conflict-aware appointment updates</span></div>
-        <div class="arch-node output-node node-f"><small>COMMUNICATION</small><strong>Email & Alerts</strong><span>Confirmations, reminders, Slack</span></div>
-        <div class="arch-node output-node node-g"><small>OPERATIONS</small><strong>Inventory & Line Items</strong><span>Stock deduction and low-stock checks</span></div>
-        <div class="arch-node output-node node-h"><small>VISIBILITY</small><strong>Logs & Dashboard</strong><span>Audit trail and revenue reporting</span></div>
+
+        <div class="ecosystem-core">
+          <div class="ecosystem-orbit orbit-outer" aria-hidden="true"></div>
+          <div class="ecosystem-orbit orbit-inner" aria-hidden="true"></div>
+          <span class="core-kicker">CONNECTED AUTOMATION LAYER</span>
+          <article class="platform-node platform-n8n">
+            <span class="platform-status" aria-hidden="true"></span>
+            <small>PRIMARY ORCHESTRATION</small><strong>n8n</strong><span>Rules • validation • routing • safeguards</span>
+          </article>
+          <div class="platform-coupling" aria-hidden="true"><i></i><span></span><i></i></div>
+          <div class="platform-row">
+            <article class="platform-node platform-zapier">
+              <span class="platform-status" aria-hidden="true"></span>
+              <small>AI + STAFF ROUTING</small><strong>zapier</strong><span>AI agents • actions • confirmations</span>
+            </article>
+            <article class="platform-node platform-ghl">
+              <span class="platform-status" aria-hidden="true"></span>
+              <small>CRM + CLIENT JOURNEY</small><strong>GHL</strong><span>Pipelines • workflows • messaging</span>
+            </article>
+          </div>
+          <div class="core-status" aria-hidden="true"><span>VALIDATED</span><span>CONNECTED</span><span>LOGGED</span></div>
+        </div>
+
+        <div class="ecosystem-column ecosystem-outputs">
+          <span class="ecosystem-column-label">SYSTEM ACTIONS + OUTCOMES</span>
+          <article class="ecosystem-node">
+            <span class="node-port" aria-hidden="true"></span>
+            <small>DATA LAYER</small><strong>Structured Records</strong><span>Clients, pets, appointments, revenue</span>
+          </article>
+          <article class="ecosystem-node">
+            <span class="node-port" aria-hidden="true"></span>
+            <small>CRM WORKFLOWS</small><strong>Pipeline & Client Journey</strong><span>Follow-ups, stages, nurture activity</span>
+          </article>
+          <article class="ecosystem-node">
+            <span class="node-port" aria-hidden="true"></span>
+            <small>COMMUNICATION</small><strong>Email, Slack & Alerts</strong><span>Confirmations, reminders, staff updates</span>
+          </article>
+          <article class="ecosystem-node">
+            <span class="node-port" aria-hidden="true"></span>
+            <small>OPERATIONS</small><strong>Inventory & Tasks</strong><span>Stock checks, line items, follow-up actions</span>
+          </article>
+          <article class="ecosystem-node">
+            <span class="node-port" aria-hidden="true"></span>
+            <small>VISIBILITY</small><strong>Audit Logs & Reporting</strong><span>Traceable activity and revenue insights</span>
+          </article>
+        </div>
       </div>
 
       <div class="architecture-actions reveal">
@@ -200,15 +258,15 @@
 
       <div class="journey-shell reveal">
         <div class="journey-tabs" role="tablist" aria-label="Automation journey">
-          <button class="journey-tab active" role="tab" aria-selected="true" data-step="booking">1. Booking</button>
-          <button class="journey-tab" role="tab" aria-selected="false" data-step="selfservice">2. Self-Service</button>
-          <button class="journey-tab" role="tab" aria-selected="false" data-step="staff">3. Staff Portal</button>
-          <button class="journey-tab" role="tab" aria-selected="false" data-step="inventory">4. Inventory</button>
-          <button class="journey-tab" role="tab" aria-selected="false" data-step="reporting">5. Reporting</button>
+          <button class="journey-tab active" id="journey-tab-booking" role="tab" aria-controls="journey-panel" aria-selected="true" tabindex="0" data-step="booking">1. Booking</button>
+          <button class="journey-tab" id="journey-tab-selfservice" role="tab" aria-controls="journey-panel" aria-selected="false" tabindex="-1" data-step="selfservice">2. Self-Service</button>
+          <button class="journey-tab" id="journey-tab-staff" role="tab" aria-controls="journey-panel" aria-selected="false" tabindex="-1" data-step="staff">3. Staff Portal</button>
+          <button class="journey-tab" id="journey-tab-inventory" role="tab" aria-controls="journey-panel" aria-selected="false" tabindex="-1" data-step="inventory">4. Inventory</button>
+          <button class="journey-tab" id="journey-tab-reporting" role="tab" aria-controls="journey-panel" aria-selected="false" tabindex="-1" data-step="reporting">5. Reporting</button>
         </div>
-        <div class="journey-content">
+        <div class="journey-content" id="journey-panel" role="tabpanel" aria-labelledby="journey-tab-booking" tabindex="0">
           <button class="journey-image js-lightbox" data-image="assets/booking-page.webp" data-title="Custom Online Booking Page" type="button">
-            <img id="journey-image" src="assets/booking-page.webp" alt="Custom online veterinary appointment booking page" />
+            <img id="journey-image" src="assets/booking-page.webp" alt="Custom online veterinary appointment booking page" width="1341" height="1151" loading="lazy" decoding="async" />
             <span>Click to enlarge ↗</span>
           </button>
           <div class="journey-copy" id="journey-copy">
@@ -227,15 +285,15 @@
 
       <div class="proof-grid">
         <button class="proof-card large js-lightbox reveal" data-image="assets/weekend-protection.webp" data-title="Weekend Booking Protection" type="button">
-          <img src="assets/weekend-protection.webp" alt="Weekend booking validation message" loading="lazy" />
+          <img src="assets/weekend-protection.webp" alt="Weekend booking validation message" width="1225" height="1043" loading="lazy" />
           <span><small>SCHEDULE SAFEGUARD</small><strong>Weekend protection</strong><em>Requests are validated before records are created.</em></span>
         </button>
         <button class="proof-card js-lightbox reveal" data-delay="80" data-image="assets/lunch-protection.webp" data-title="Lunch-Break Booking Protection" type="button">
-          <img src="assets/lunch-protection.webp" alt="Lunch-break booking validation message" loading="lazy" />
+          <img src="assets/lunch-protection.webp" alt="Lunch-break booking validation message" width="1290" height="1067" loading="lazy" />
           <span><small>OPERATING HOURS</small><strong>Lunch-break protection</strong><em>Clinic rules are applied consistently.</em></span>
         </button>
         <button class="proof-card js-lightbox reveal" data-delay="160" data-image="assets/confirmation-email.webp" data-title="Appointment Confirmation Email" type="button">
-          <img src="assets/confirmation-email.webp" alt="Automated appointment confirmation email" loading="lazy" />
+          <img src="assets/confirmation-email.webp" alt="Automated appointment confirmation email" width="1768" height="1101" loading="lazy" />
           <span><small>CLIENT COMMUNICATION</small><strong>Automatic confirmation</strong><em>Details and self-service links are sent immediately.</em></span>
         </button>
       </div>
@@ -251,7 +309,7 @@
       <div class="portal-showcase reveal">
         <div class="portal-device">
           <div class="browser-bar"><i></i><i></i><i></i><span>Staff Management Portal</span></div>
-          <img src="assets/add-charges.webp" alt="Staff management portal showing appointment, payment, and add-on item updates" loading="lazy" />
+          <img src="assets/add-charges.webp" alt="Staff management portal showing appointment, payment, and add-on item updates" width="852" height="1193" loading="lazy" />
         </div>
         <div class="portal-copy">
           <span class="eyebrow">ONE STAFF UPDATE</span>
@@ -268,9 +326,9 @@
       </div>
 
       <div class="alert-row">
-        <button class="alert-card js-lightbox reveal" data-image="assets/slack-booking.webp" data-title="New Booking Alert" type="button"><img src="assets/slack-booking.webp" alt="Slack new booking notification" loading="lazy" /><span><b>New booking alert</b><small>Staff receives the Booking ID and key details.</small></span></button>
-        <button class="alert-card js-lightbox reveal" data-delay="90" data-image="assets/slack-status.webp" data-title="Appointment Status Update" type="button"><img src="assets/slack-status.webp" alt="Slack appointment status update" loading="lazy" /><span><b>Status update</b><small>Operational changes are visible without opening the database.</small></span></button>
-        <button class="alert-card js-lightbox reveal" data-delay="180" data-image="assets/slack-low-stock.webp" data-title="Low Stock Alert" type="button"><img src="assets/slack-low-stock.webp" alt="Slack low stock notification" loading="lazy" /><span><b>Low-stock alert</b><small>Reorder risk is surfaced when the transaction happens.</small></span></button>
+        <button class="alert-card js-lightbox reveal" data-image="assets/slack-booking.webp" data-title="New Booking Alert" type="button"><img src="assets/slack-booking.webp" alt="Slack new booking notification" width="1669" height="1158" loading="lazy" /><span><b>New booking alert</b><small>Staff receives the Booking ID and key details.</small></span></button>
+        <button class="alert-card js-lightbox reveal" data-delay="90" data-image="assets/slack-status.webp" data-title="Appointment Status Update" type="button"><img src="assets/slack-status.webp" alt="Slack appointment status update" width="1760" height="1180" loading="lazy" /><span><b>Status update</b><small>Operational changes are visible without opening the database.</small></span></button>
+        <button class="alert-card js-lightbox reveal" data-delay="180" data-image="assets/slack-low-stock.webp" data-title="Low Stock Alert" type="button"><img src="assets/slack-low-stock.webp" alt="Slack low stock notification" width="1833" height="1172" loading="lazy" /><span><b>Low-stock alert</b><small>Reorder risk is surfaced when the transaction happens.</small></span></button>
       </div>
     </section>
 
@@ -287,9 +345,9 @@
         </div>
       </div>
       <div class="data-stack reveal" data-delay="120">
-        <button class="data-card data-a js-lightbox" data-image="assets/appointments-db.webp" data-title="Appointments Database" type="button"><img src="assets/appointments-db.webp" alt="Appointments database" loading="lazy" /><span>APPOINTMENTS</span></button>
-        <button class="data-card data-b js-lightbox" data-image="assets/inventory-db.webp" data-title="Inventory Database" type="button"><img src="assets/inventory-db.webp" alt="Inventory database" loading="lazy" /><span>INVENTORY</span></button>
-        <button class="data-card data-c js-lightbox" data-image="assets/logs-db.webp" data-title="Workflow Logs" type="button"><img src="assets/logs-db.webp" alt="Workflow logs database" loading="lazy" /><span>WORKFLOW LOGS</span></button>
+        <button class="data-card data-a js-lightbox" data-image="assets/appointments-db.webp" data-title="Appointments Database" type="button"><img src="assets/appointments-db.webp" alt="Appointments database" width="1900" height="676" loading="lazy" /><span>APPOINTMENTS</span></button>
+        <button class="data-card data-b js-lightbox" data-image="assets/inventory-db.webp" data-title="Inventory Database" type="button"><img src="assets/inventory-db.webp" alt="Inventory database" width="1886" height="955" loading="lazy" /><span>INVENTORY</span></button>
+        <button class="data-card data-c js-lightbox" data-image="assets/logs-db.webp" data-title="Workflow Logs" type="button"><img src="assets/logs-db.webp" alt="Workflow logs database" width="1011" height="1105" loading="lazy" /><span>WORKFLOW LOGS</span></button>
       </div>
     </section>
 
@@ -308,7 +366,7 @@
           <button class="btn btn-primary js-lightbox" data-image="assets/revenue-dashboard.webp" data-title="Revenue Dashboard" type="button">View Full Dashboard ↗</button>
         </div>
         <button class="dashboard-frame js-lightbox" data-image="assets/revenue-dashboard.webp" data-title="Revenue Dashboard" type="button">
-          <img src="assets/revenue-dashboard.webp" alt="Revenue dashboard with paid, expected, cancelled, add-on, weekly, monthly, category, and top-item reporting" loading="lazy" />
+          <img src="assets/revenue-dashboard.webp" alt="Revenue dashboard with paid, expected, cancelled, add-on, weekly, monthly, category, and top-item reporting" width="1473" height="1091" loading="lazy" />
           <span>Click to inspect the dashboard</span>
         </button>
       </div>
@@ -376,7 +434,7 @@
     <section class="section video-section" id="video">
       <div class="video-shell reveal">
         <button class="video-poster js-open-video" type="button" aria-label="Open full technical walkthrough">
-          <img src="assets/video-poster.webp" alt="Video cover for the Paws and Care veterinary clinic automation walkthrough" loading="lazy" />
+          <img src="assets/video-poster.webp" alt="Video cover for the Paws and Care veterinary clinic automation walkthrough" width="1600" height="900" loading="lazy" />
           <span class="play-button">▶</span>
           <span class="video-duration">FULL TECHNICAL CASE STUDY • ENGLISH CAPTIONS</span>
         </button>
@@ -387,12 +445,343 @@
           <div class="video-chapters">
             <span>Booking validation</span><span>Client self-service</span><span>Database verification</span><span>Staff portal</span><span>Inventory & revenue</span>
           </div>
-          <button class="btn btn-primary js-open-video" type="button">Watch Full Walkthrough <span>▶</span></button>
+          <div class="video-actions">
+            <button class="btn btn-primary js-open-video" type="button">Watch Full Walkthrough <span>▶</span></button>
+            <a class="text-link" href="#ai-operations">Continue to AI Operations &rarr;</a>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section ghl-section">
+    <div class="system-handoff system-handoff-aiops reveal" aria-hidden="true">
+      <span>PUBLIC-FACING WALKTHROUGH</span>
+      <i><b></b></i>
+      <span>INTERNAL AI OPERATIONS</span>
+    </div>
+
+    <section class="section aiops-section" id="ai-operations" aria-labelledby="aiops-title">
+      <div class="aiops-environment" aria-hidden="true">
+        <span class="aiops-orb aiops-orb-one"></span>
+        <span class="aiops-orb aiops-orb-two"></span>
+        <span class="aiops-grid-plane"></span>
+      </div>
+
+      <div class="aiops-shell">
+        <header class="aiops-opening">
+          <div class="aiops-opening-copy reveal">
+            <span class="aiops-kicker"><i aria-hidden="true"></i> INTERNAL CLINIC OPERATIONS INTELLIGENCE</span>
+            <h2 id="aiops-title">Paws &amp; Care AI Operations Assistant</h2>
+            <p class="aiops-project-subtitle">Conversational Clinic Intelligence and Staff Workflow Automation Powered by Zapier</p>
+            <h3>Ask the operation. Get a live answer. Approve the next action.</h3>
+            <p class="aiops-lead">Clinic staff use Slack to ask operational questions, retrieve live answers grounded in connected Google Sheets data, and move approved follow-up work into ClickUp through a controlled Zapier workflow.</p>
+            <div class="aiops-platforms" aria-label="Connected platforms">
+              <span>Slack</span>
+              <span class="zapier-chip">Zapier Agents</span>
+              <span>Google Sheets</span>
+              <span>Webhooks</span>
+              <span>ClickUp API</span>
+            </div>
+            <div class="aiops-opening-actions">
+              <a class="btn btn-primary" href="#aiops-sequence">Explore the operation sequence <span>&darr;</span></a>
+              <span class="aiops-demo-note">Tested demonstration &middot; Internal staff operations &middot; No medical advice</span>
+            </div>
+          </div>
+
+          <div class="aiops-opening-visual reveal" data-delay="120" aria-label="Layered proof showing staff requests in Slack and the Zapier operations workflow">
+            <div class="aiops-visual-halo" aria-hidden="true"></div>
+            <button class="aiops-layer aiops-layer-workflow js-lightbox" type="button" data-image="assets/zapier/01-zapier-workflow.webp" data-title="Zapier Operations Router Workflow">
+              <span class="aiops-layer-top"><small>ORCHESTRATION MAP</small><b>01 / ROUTER</b></span>
+              <img src="assets/zapier/01-zapier-workflow.webp" alt="Zapier workflow routing Slack staff requests through data retrieval, agent analysis, approval, webhooks, and task confirmation" width="1111" height="1187" loading="lazy" />
+            </button>
+            <button class="aiops-layer aiops-layer-slack js-lightbox" type="button" data-image="assets/zapier/02-slack-operations-overview.webp" data-title="Slack Operations Requests">
+              <span class="aiops-layer-top"><small>STAFF INTERFACE</small><b>LIVE / SLACK</b></span>
+              <img src="assets/zapier/02-slack-operations-overview.webp" alt="Slack channel showing an operational ClickUp task request and a request for today's appointments" width="1219" height="255" loading="lazy" />
+            </button>
+            <div class="aiops-status-rail" role="list" aria-label="Implemented workflow controls">
+              <div class="aiops-status-float aiops-status-read" role="listitem"><i aria-hidden="true"></i><span>READ PATH</span><b>DATA GROUNDED</b></div>
+              <div class="aiops-status-float aiops-status-action" role="listitem"><i aria-hidden="true"></i><span>ACTION PATH</span><b>APPROVAL GATED</b></div>
+            </div>
+          </div>
+        </header>
+
+        <section class="aiops-shift" aria-labelledby="aiops-shift-title">
+          <div class="aiops-shift-intro reveal">
+            <span class="aiops-section-label">THE OPERATING SHIFT</span>
+            <h3 id="aiops-shift-title">From manual lookup and handoffs to one controlled staff conversation.</h3>
+            <p>Staff and doctors otherwise spend time searching spreadsheet tabs for appointment, revenue, and inventory information. Follow-up tasks are recreated by hand, which slows the handoff and makes completion harder to review.</p>
+          </div>
+          <div class="aiops-shift-grid">
+            <article class="aiops-shift-card aiops-before reveal">
+              <span>BEFORE &middot; MANUAL WORK</span>
+              <ul>
+                <li>Manual spreadsheet searches</li>
+                <li>Disconnected staff questions</li>
+                <li>Repeated task creation</li>
+                <li>Weak follow-up visibility</li>
+              </ul>
+            </article>
+            <div class="aiops-shift-bridge" aria-hidden="true"><i></i><span>ROUTED</span><i></i></div>
+            <article class="aiops-shift-card aiops-after reveal" data-delay="100">
+              <span>AFTER &middot; CONTROLLED AUTOMATION</span>
+              <ul>
+                <li>Conversational operational lookup</li>
+                <li>Live data-backed responses</li>
+                <li>Approval-controlled actions</li>
+                <li>Trackable ClickUp follow-through</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section class="aiops-sequence reveal" id="aiops-sequence" aria-labelledby="aiops-sequence-title">
+          <div class="aiops-block-heading">
+            <div>
+              <span class="aiops-section-label">INTERACTIVE OPERATION SEQUENCE</span>
+              <h3 id="aiops-sequence-title">One staff request, six controlled system stages.</h3>
+            </div>
+            <p>Use the stage controls to follow how a question becomes a grounded answer or an approved operational action.</p>
+          </div>
+
+          <div class="aiops-tabs" role="tablist" aria-label="AI operations workflow stages">
+            <button class="aiops-tab is-selected" id="aiops-tab-ask" type="button" role="tab" aria-selected="true" aria-controls="aiops-panel-ask" data-aiops-tab="ask"><span>01</span>ASK</button>
+            <button class="aiops-tab" id="aiops-tab-analyze" type="button" role="tab" aria-selected="false" aria-controls="aiops-panel-analyze" data-aiops-tab="analyze"><span>02</span>ANALYZE</button>
+            <button class="aiops-tab" id="aiops-tab-retrieve" type="button" role="tab" aria-selected="false" aria-controls="aiops-panel-retrieve" data-aiops-tab="retrieve"><span>03</span>RETRIEVE</button>
+            <button class="aiops-tab" id="aiops-tab-approve" type="button" role="tab" aria-selected="false" aria-controls="aiops-panel-approve" data-aiops-tab="approve"><span>04</span>APPROVE</button>
+            <button class="aiops-tab" id="aiops-tab-execute" type="button" role="tab" aria-selected="false" aria-controls="aiops-panel-execute" data-aiops-tab="execute"><span>05</span>EXECUTE</button>
+            <button class="aiops-tab" id="aiops-tab-log" type="button" role="tab" aria-selected="false" aria-controls="aiops-panel-log" data-aiops-tab="log"><span>06</span>LOG</button>
+          </div>
+
+          <div class="aiops-tabpanels">
+            <article class="aiops-tabpanel" id="aiops-panel-ask" role="tabpanel" aria-labelledby="aiops-tab-ask" tabindex="0" data-aiops-panel="ask">
+              <button class="aiops-sequence-media js-lightbox" type="button" data-image="assets/zapier/02-slack-operations-overview.webp" data-title="Slack Staff Operations Requests">
+                <img src="assets/zapier/02-slack-operations-overview.webp" alt="Slack operations channel showing a staff task request and today's appointment lookup request" width="1219" height="255" loading="lazy" />
+                <span>Open Slack proof &nearr;</span>
+              </button>
+              <div class="aiops-sequence-copy">
+                <span class="aiops-stage-code">STAGE 01 &middot; STAFF INTERFACE</span>
+                <h4>Ask in the channel where the team already communicates.</h4>
+                <p>Staff submit plain-language operational requests in Slack, including appointment lookup and follow-up task requests. The assistant is positioned for internal staff operations, not clinical guidance.</p>
+                <div class="aiops-stage-proof"><b>EVIDENCE</b> Slack captures the request and keeps the conversation visible to the team.</div>
+              </div>
+            </article>
+
+            <article class="aiops-tabpanel" id="aiops-panel-analyze" role="tabpanel" aria-labelledby="aiops-tab-analyze" tabindex="0" data-aiops-panel="analyze">
+              <button class="aiops-sequence-media js-lightbox" type="button" data-image="assets/zapier/07-zapier-activity.webp" data-title="Zapier Agent Activity">
+                <img src="assets/zapier/07-zapier-activity.webp" alt="Zapier activity table showing task-request analysis runs and completion states" width="2400" height="417" loading="lazy" />
+                <span>Open activity proof &nearr;</span>
+              </button>
+              <div class="aiops-sequence-copy">
+                <span class="aiops-stage-code">STAGE 02 &middot; INTENT ROUTING</span>
+                <h4>Interpret the request before choosing a data or action path.</h4>
+                <p>Zapier routes the Slack message to an operations agent and, where needed, a specialized agent for revenue or inventory analysis. The activity view preserves evidence of the analysis run.</p>
+                <div class="aiops-stage-proof"><b>EVIDENCE</b> Agent activity and completion states remain available for review.</div>
+              </div>
+            </article>
+
+            <article class="aiops-tabpanel aiops-retrieve-panel" id="aiops-panel-retrieve" role="tabpanel" aria-labelledby="aiops-tab-retrieve" tabindex="0" data-aiops-panel="retrieve">
+              <div class="aiops-sequence-media aiops-dual-media">
+                <button class="js-lightbox" type="button" data-image="assets/zapier/03-revenue-answer.webp" data-title="Live Paid Add-on Revenue Response">
+                  <img src="assets/zapier/03-revenue-answer.webp" alt="Slack response reporting paid add-on revenue from connected operational data" width="990" height="394" loading="lazy" />
+                  <span>Revenue answer</span>
+                </button>
+                <button class="js-lightbox" type="button" data-image="assets/zapier/04-inventory-answer.webp" data-title="Live Low-stock Inventory Response">
+                  <img src="assets/zapier/04-inventory-answer.webp" alt="Slack response listing current low-stock inventory and reorder status" width="1000" height="540" loading="lazy" />
+                  <span>Inventory answer</span>
+                </button>
+              </div>
+              <div class="aiops-sequence-copy">
+                <span class="aiops-stage-code">STAGE 03 &middot; LIVE DATA</span>
+                <h4>Retrieve current operational data and return a concise answer.</h4>
+                <p>Specialized paths read the relevant Google Sheets data for revenue or inventory, then return the operational result to the original Slack thread.</p>
+                <div class="aiops-stage-proof"><b>EVIDENCE</b> Paid add-on revenue and low-stock results are returned in the staff channel.</div>
+              </div>
+            </article>
+
+            <article class="aiops-tabpanel" id="aiops-panel-approve" role="tabpanel" aria-labelledby="aiops-tab-approve" tabindex="0" data-aiops-panel="approve">
+              <button class="aiops-sequence-media js-lightbox" type="button" data-image="assets/zapier/05-task-approval-and-created.webp" data-title="Approval Required Before ClickUp Task Creation">
+                <img src="assets/zapier/05-task-approval-and-created.webp" alt="Slack thread showing a proposed ClickUp task, explicit approval, and successful task creation confirmation" width="988" height="580" loading="lazy" />
+                <span>Open approval proof &nearr;</span>
+              </button>
+              <div class="aiops-sequence-copy">
+                <span class="aiops-stage-code">STAGE 04 &middot; CONTROL GATE</span>
+                <h4>Block task creation until the proposed action is explicitly approved.</h4>
+                <p>The assistant summarizes the requested task, type, priority, and details before any ClickUp action is allowed to continue.</p>
+                <div class="aiops-stage-proof"><b>EVIDENCE</b> The Slack thread states that approval is required and records who approved.</div>
+              </div>
+            </article>
+
+            <article class="aiops-tabpanel" id="aiops-panel-execute" role="tabpanel" aria-labelledby="aiops-tab-execute" tabindex="0" data-aiops-panel="execute">
+              <button class="aiops-sequence-media js-lightbox" type="button" data-image="assets/zapier/06-clickup-board.webp" data-title="ClickUp Operations Task Board">
+                <img src="assets/zapier/06-clickup-board.webp" alt="ClickUp operations board showing the created follow-up task in the not-started group" width="2400" height="576" loading="lazy" />
+                <span>Open ClickUp proof &nearr;</span>
+              </button>
+              <div class="aiops-sequence-copy">
+                <span class="aiops-stage-code">STAGE 05 &middot; API EXECUTION</span>
+                <h4>Execute the approved task through Webhooks by Zapier and the ClickUp REST API.</h4>
+                <p>After approval, the workflow formats the request, calls the supported API path, and returns the created task state to Slack.</p>
+                <div class="aiops-stage-proof"><b>EVIDENCE</b> The requested unpaid-transactions review appears on the ClickUp board.</div>
+              </div>
+            </article>
+
+            <article class="aiops-tabpanel" id="aiops-panel-log" role="tabpanel" aria-labelledby="aiops-tab-log" tabindex="0" data-aiops-panel="log">
+              <button class="aiops-sequence-media js-lightbox" type="button" data-image="assets/zapier/07-zapier-activity.webp" data-title="Zapier Agent Activity and Completion States">
+                <img src="assets/zapier/07-zapier-activity.webp" alt="Zapier activity table retaining task-analysis records and completion states" width="2400" height="417" loading="lazy" />
+                <span>Open log proof &nearr;</span>
+              </button>
+              <div class="aiops-sequence-copy">
+                <span class="aiops-stage-code">STAGE 06 &middot; REVIEWABILITY</span>
+                <h4>Keep the operational trail visible for review and troubleshooting.</h4>
+                <p>Activity tracking exposes agent runs and completion states, while the Slack confirmation and ClickUp board provide downstream proof of the approved action.</p>
+                <div class="aiops-stage-proof"><b>EVIDENCE</b> Analysis and execution activity can be inspected after the staff conversation.</div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="aiops-architecture-block" id="aiops-architecture" aria-labelledby="aiops-architecture-title">
+          <div class="aiops-block-heading reveal">
+            <div>
+              <span class="aiops-section-label">ANIMATED SYSTEM ARCHITECTURE</span>
+              <h3 id="aiops-architecture-title">Read paths answer. Action paths clarify, approve, execute, and log.</h3>
+            </div>
+            <p>Signal movement follows the implemented routing logic, separating read-only data retrieval from approval-required task creation.</p>
+          </div>
+
+          <div class="aiops-architecture reveal" aria-label="Slack staff requests move through the Zapier operations router and agent layer. Read requests retrieve Google Sheets data and return answers to Slack. Task requests move through clarification and approval before Webhooks by Zapier calls the ClickUp REST API. Every path retains activity visibility.">
+            <div class="aiops-arch-core">
+              <article class="aiops-arch-node arch-node--ask"><small>STAFF INTERFACE</small><strong>Staff in Slack</strong><span>Question or task request</span></article>
+              <div class="aiops-arch-link arch-link-vertical" aria-hidden="true"><i></i></div>
+              <article class="aiops-arch-node arch-node--router"><small>ORCHESTRATION</small><strong>Zapier Operations Router</strong><span>Fast path, fallback, and response routing</span></article>
+              <div class="aiops-arch-link arch-link-vertical" aria-hidden="true"><i></i></div>
+              <article class="aiops-arch-node arch-node--analyze"><small>INTELLIGENCE LAYER</small><strong>Zapier Agent / Specialized Agent</strong><span>Intent interpretation and scoped analysis</span></article>
+              <div class="aiops-arch-link arch-link-vertical" aria-hidden="true"><i></i></div>
+              <article class="aiops-arch-node arch-node--route"><small>DECISION</small><strong>Intent and Action Routing</strong><span>Read-only request or approval-required action</span></article>
+            </div>
+
+            <div class="aiops-arch-paths">
+              <article class="aiops-arch-path aiops-read-path">
+                <header><span>READ PATH</span><b>NO WRITE ACTION</b></header>
+                <div class="aiops-path-node arch-node--source"><small>LIVE SOURCE</small><strong>Google Sheets</strong><span>Appointments &middot; revenue &middot; inventory</span></div>
+                <div class="aiops-path-link" aria-hidden="true"><i></i></div>
+                <div class="aiops-path-node arch-node--answer"><small>GROUNDED RESPONSE</small><strong>Operational Answer</strong><span>Current result formatted for staff</span></div>
+                <div class="aiops-path-link" aria-hidden="true"><i></i></div>
+                <div class="aiops-path-node path-node-complete arch-node--return"><small>RETURN CHANNEL</small><strong>Slack</strong><span>Answer in the existing conversation</span></div>
+              </article>
+
+              <article class="aiops-arch-path aiops-action-path">
+                <header><span>ACTION PATH</span><b>APPROVAL REQUIRED</b></header>
+                <div class="aiops-action-chain">
+                  <div class="aiops-path-node arch-node--request"><small>REQUEST</small><strong>Task details</strong><span>Owner, type, priority, due context</span></div>
+                  <div class="aiops-path-link" aria-hidden="true"><i></i></div>
+                  <div class="aiops-path-node arch-node--clarify"><small>CLARIFY</small><strong>Missing details</strong><span>Resolve ambiguity before action</span></div>
+                  <div class="aiops-path-link" aria-hidden="true"><i></i></div>
+                  <div class="aiops-path-node path-node-approval arch-node--approve"><small>CONTROL GATE</small><strong>Explicit approval</strong><span>No approval, no task creation</span></div>
+                  <div class="aiops-path-link" aria-hidden="true"><i></i></div>
+                  <div class="aiops-path-node arch-node--execute"><small>EXECUTE</small><strong>Webhooks by Zapier</strong><span>ClickUp REST API request</span></div>
+                  <div class="aiops-path-link" aria-hidden="true"><i></i></div>
+                  <div class="aiops-path-node path-node-complete arch-node--confirm"><small>CONFIRM</small><strong>Task created</strong><span>ClickUp state returned to Slack</span></div>
+                </div>
+              </article>
+            </div>
+
+            <div class="aiops-audit-rail arch-node--log">
+              <span><i aria-hidden="true"></i> EVERY PATH</span>
+              <strong>Activity record / audit visibility</strong>
+              <small>Agent runs, response state, approval evidence, and task confirmation remain available for review.</small>
+            </div>
+          </div>
+        </section>
+
+        <section class="aiops-proof-block" aria-labelledby="aiops-proof-title">
+          <div class="aiops-block-heading reveal">
+            <div>
+              <span class="aiops-section-label">LIVE PROOF PANELS</span>
+              <h3 id="aiops-proof-title">Evidence from the tested demonstration system.</h3>
+            </div>
+            <p>Each panel answers a specific implementation question rather than presenting a generic screenshot gallery.</p>
+          </div>
+
+          <div class="aiops-proof-mosaic">
+            <button class="aiops-proof-card proof-slack js-lightbox reveal" type="button" data-image="assets/zapier/02-slack-operations-overview.webp" data-title="Slack Staff Request Proof">
+              <img src="assets/zapier/02-slack-operations-overview.webp" alt="Slack operational requests for a ClickUp follow-up task and today's appointments" width="1219" height="255" loading="lazy" />
+              <span><small>STAFF REQUEST</small><strong>Operational questions begin in Slack.</strong><em>Staff use the existing channel for lookup and action requests.</em></span>
+            </button>
+            <button class="aiops-proof-card proof-workflow js-lightbox reveal" type="button" data-delay="80" data-image="assets/zapier/01-zapier-workflow.webp" data-title="Zapier Operations Router Proof">
+              <img src="assets/zapier/01-zapier-workflow.webp" alt="Zapier workflow showing read, agent, approval, decline, webhook, and confirmation routes" width="1111" height="1187" loading="lazy" />
+              <span><small>ORCHESTRATION</small><strong>One router separates lookup, clarification, approval, and execution.</strong><em>The full Zapier path remains inspectable.</em></span>
+            </button>
+            <button class="aiops-proof-card proof-revenue js-lightbox reveal" type="button" data-image="assets/zapier/03-revenue-answer.webp" data-title="Live Paid Add-on Revenue Response">
+              <img src="assets/zapier/03-revenue-answer.webp" alt="Slack response reporting current paid add-on revenue and transaction count" width="990" height="394" loading="lazy" />
+              <span><small>LIVE REVENUE</small><strong>Revenue response grounded in current sheet data.</strong><em>The result returns to the original staff thread.</em></span>
+            </button>
+            <button class="aiops-proof-card proof-inventory js-lightbox reveal" type="button" data-delay="70" data-image="assets/zapier/04-inventory-answer.webp" data-title="Live Low-stock Inventory Response">
+              <img src="assets/zapier/04-inventory-answer.webp" alt="Slack low-stock response listing inventory quantities and reorder needs" width="1000" height="540" loading="lazy" />
+              <span><small>INVENTORY LOOKUP</small><strong>Low-stock result returned in the staff channel.</strong><em>Current quantities and reorder context stay visible.</em></span>
+            </button>
+            <button class="aiops-proof-card proof-approval js-lightbox reveal" type="button" data-delay="120" data-image="assets/zapier/05-task-approval-and-created.webp" data-title="Approval-gated ClickUp Task Proof">
+              <img src="assets/zapier/05-task-approval-and-created.webp" alt="Slack thread showing a ClickUp task proposal, approval requirement, approver, and creation confirmation" width="988" height="580" loading="lazy" />
+              <span><small>CONTROL GATE</small><strong>Task creation is blocked until explicit approval.</strong><em>The proposal and approver remain in the conversation.</em></span>
+            </button>
+            <button class="aiops-proof-card proof-clickup js-lightbox reveal" type="button" data-image="assets/zapier/06-clickup-board.webp" data-title="ClickUp REST API Execution Proof">
+              <img src="assets/zapier/06-clickup-board.webp" alt="ClickUp operations board showing the API-created unpaid-transactions review task" width="2400" height="576" loading="lazy" />
+              <span><small>EXECUTION PROOF</small><strong>ClickUp action executed through the REST API.</strong><em>The approved follow-up appears on the operations board.</em></span>
+            </button>
+            <button class="aiops-proof-card proof-activity js-lightbox reveal" type="button" data-delay="90" data-image="assets/zapier/07-zapier-activity.webp" data-title="Zapier Activity Visibility Proof">
+              <img src="assets/zapier/07-zapier-activity.webp" alt="Zapier activity table showing task-analysis runs and completion states" width="2400" height="417" loading="lazy" />
+              <span><small>ACTIVITY VISIBILITY</small><strong>Agent activity remains visible for review.</strong><em>Run and completion states support troubleshooting.</em></span>
+            </button>
+          </div>
+        </section>
+
+        <section class="aiops-controls" aria-labelledby="aiops-controls-title">
+          <div class="aiops-control-panel reveal">
+            <div class="aiops-control-heading">
+              <span class="aiops-section-label">SAFETY &amp; CONTROL PANEL</span>
+              <h3 id="aiops-controls-title">Operational intelligence with deliberate boundaries.</h3>
+              <p>This tested demonstration supports staff operations and API-integration proof. It does not replace clinical judgment.</p>
+            </div>
+            <div class="aiops-control-grid">
+              <article><span>01</span><div><strong>Live operational data</strong><p>Connected data is used for appointment, revenue, and inventory answers.</p></div></article>
+              <article><span>02</span><div><strong>Approval before creation</strong><p>ClickUp task creation is held until an explicit approval is recorded.</p></div></article>
+              <article><span>03</span><div><strong>No medical diagnosis</strong><p>The assistant is not designed or presented as a medical-advice system.</p></div></article>
+              <article><span>04</span><div><strong>Sensitive actions excluded</strong><p>No deletion, refunds, paid-revenue changes, or bulk sensitive updates are demonstrated.</p></div></article>
+              <article><span>05</span><div><strong>Visible activity</strong><p>Agent runs and completion states remain available for review and troubleshooting.</p></div></article>
+            </div>
+          </div>
+        </section>
+
+        <section class="aiops-outcomes" aria-labelledby="aiops-outcomes-title">
+          <div class="aiops-block-heading reveal">
+            <div>
+              <span class="aiops-section-label">PRACTICAL BUSINESS OUTCOMES</span>
+              <h3 id="aiops-outcomes-title">A clearer operational path across the tools already in use.</h3>
+            </div>
+            <p>No speculative savings claims&mdash;just the practical improvements demonstrated by the workflow.</p>
+          </div>
+          <div class="aiops-outcome-grid">
+            <article class="reveal"><span>01</span><h4>Less time searching spreadsheets</h4><p>Ask for current operational information from Slack.</p></article>
+            <article class="reveal" data-delay="60"><span>02</span><h4>Faster operational answers</h4><p>Return live appointment, revenue, and inventory results.</p></article>
+            <article class="reveal" data-delay="120"><span>03</span><h4>Safer staff actions</h4><p>Require clarification and approval before task creation.</p></article>
+            <article class="reveal" data-delay="180"><span>04</span><h4>Better follow-up visibility</h4><p>Keep task state visible in Slack and ClickUp.</p></article>
+            <article class="reveal" data-delay="240"><span>05</span><h4>Trackable task execution</h4><p>Connect the approved request to API and activity proof.</p></article>
+            <article class="reveal" data-delay="300"><span>06</span><h4>Stronger coordination across tools</h4><p>Link staff conversation, data, workflow logic, and tasks.</p></article>
+          </div>
+        </section>
+
+        <div class="aiops-boundary-note reveal">
+          <span>DEMONSTRATION BOUNDARY</span>
+          <p>Paws &amp; Care AI Operations Assistant is an internal staff-operations demonstration and proof of automation and API-integration capability. It is not a medical-advice assistant and is not a replacement for clinical judgment.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="system-handoff system-handoff-ghl reveal" aria-hidden="true">
+      <span>INTERNAL STAFF OPERATIONS</span>
+      <i><b></b></i>
+      <span>PATIENT JOURNEY CRM</span>
+    </div>
+
+    <section class="section ghl-section" id="ghl-project">
       <div class="ghl-card reveal">
         <div class="ghl-glow" aria-hidden="true"></div>
         <div class="ghl-visual-column">
@@ -402,7 +791,7 @@
               <span>LIVE GHL PROJECT ↗</span>
             </div>
             <div class="ghl-preview-frame">
-              <img src="assets/ghl-complete-system-build.webp" alt="Complete GoHighLevel healthcare CRM system build showing patient pipeline, AI receptionist, reminders, no-show recovery, review routing, booking calendar, and follow-up automation" loading="lazy" />
+              <img src="assets/ghl-complete-system-build.webp" alt="Complete GoHighLevel healthcare CRM system build showing patient pipeline, AI receptionist, reminders, no-show recovery, review routing, booking calendar, and follow-up automation" width="1241" height="1176" loading="lazy" />
               <div class="ghl-preview-caption">
                 <strong>Explore the complete patient-journey system</strong>
                 <small>Pipeline • AI Receptionist • Booking • Reminders • Recovery • Reviews • Retention</small>
@@ -424,7 +813,7 @@
 
     <section class="section about-section">
       <div class="about-card reveal">
-        <div class="about-photo"><img src="assets/profile.webp" alt="Cyruse Jeremias" loading="lazy" /></div>
+        <div class="about-photo"><img src="assets/profile.webp" alt="Cyruse Jeremias" width="1024" height="1536" loading="lazy" /></div>
         <div class="about-copy">
           <span class="eyebrow">WHY WORK WITH ME</span>
           <h2>I build with the workflow in mind—not just the tool.</h2>
@@ -447,8 +836,8 @@
           </div>
         </div>
         <div class="contact-details">
-          <a href="mailto:Cyrusejeremias29@gmail.com"><small>EMAIL</small><strong>Cyrusejeremias29@gmail.com</strong></a>
-          <a href="tel:+639564432202"><small>PHONE</small><strong>+63 956 443 2202</strong></a>
+          <a class="js-email-link" href="mailto:Cyrusejeremias29@gmail.com"><small>EMAIL</small><strong class="js-email-text">Cyrusejeremias29@gmail.com</strong></a>
+          <a class="js-phone-link" href="tel:+639564432202"><small>PHONE</small><strong>+63 956 443 2202</strong></a>
           <div><small>LOCATION</small><strong>Antipolo City, Philippines</strong></div>
           <div><small>AVAILABILITY</small><strong>Remote • US/AU-friendly hours</strong></div>
         </div>
@@ -457,20 +846,20 @@
   </main>
 
   <footer class="site-footer">
-    <a class="brand" href="#top"><img src="assets/cytech-symbol.webp" alt="" /><span><strong>CY-TECH</strong><small>VA • AUTOMATION SYSTEMS</small></span></a>
+    <a class="brand" href="#top"><img src="assets/cytech-symbol.webp" alt="" width="722" height="636" loading="lazy" decoding="async" /><span><strong>CY-TECH</strong><small>VA • AUTOMATION SYSTEMS</small></span></a>
     <p>Healthcare & Clinic Automation Specialist • n8n Operations Automation • GoHighLevel CRM Systems</p>
-    <a href="#top">Back to top ↑</a>
+    <a class="js-back-to-top" href="#top">Back to top ↑</a>
   </footer>
 
-  <div class="modal" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+  <div class="modal" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
     <button class="modal-backdrop js-close-modal" type="button" aria-label="Close image preview"></button>
-    <div class="lightbox-panel" id="lightbox-panel" role="document">
+    <div class="lightbox-panel" id="lightbox-panel" role="document" tabindex="-1">
       <div class="modal-top">
         <div><span class="eyebrow" id="lightbox-kicker">PROJECT PROOF</span><h2 id="lightbox-title">Project Screenshot</h2></div>
         <button class="modal-close js-close-modal" type="button" aria-label="Close">×</button>
       </div>
       <div class="lightbox-content">
-        <div class="lightbox-stage"><img id="lightbox-image" src="assets/booking-page.webp" alt="" /></div>
+        <div class="lightbox-stage"><img id="lightbox-image" src="assets/booking-page.webp" alt="" width="1341" height="1151" loading="lazy" decoding="async" /></div>
         <aside class="lightbox-details" id="lightbox-details" hidden>
           <span class="workflow-detail-label">WHAT THIS WORKFLOW SOLVES</span>
           <h3 id="lightbox-summary-title"></h3>
@@ -490,15 +879,16 @@
     </div>
   </div>
 
-  <div class="modal" id="video-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="video-modal-title">
+  <div class="modal" id="video-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="video-modal-title" aria-describedby="video-status" hidden>
     <button class="modal-backdrop js-close-video" type="button" aria-label="Close video"></button>
-    <div class="video-modal-panel" role="document">
+    <div class="video-modal-panel" role="document" tabindex="-1">
       <div class="modal-top"><div><span class="eyebrow">FULL TECHNICAL WALKTHROUGH</span><h2 id="video-modal-title">Paws & Care Clinic Operations Automation</h2></div><button class="modal-close js-close-video" type="button" aria-label="Close">×</button></div>
       <div class="video-embed" id="video-embed">
-        <img src="assets/video-poster.webp" alt="Paws and Care automation walkthrough cover" />
+        <img class="video-poster-image" src="assets/video-poster.webp" alt="Paws and Care automation walkthrough cover" width="1600" height="900" loading="lazy" decoding="async" />
         <div class="video-pending" id="video-pending">
-          <strong>Video hosting link pending</strong>
-          <span>The technical walkthrough is temporarily unavailable. Please use the external video link or contact Cy-TECH VA.</span>
+          <strong id="video-state-title">Loading secure player</strong>
+          <span id="video-status" role="status" aria-live="polite">The walkthrough poster will remain visible until the Bunny player is ready.</span>
+          <button class="btn btn-ghost video-retry" id="video-retry" type="button" hidden>Retry player</button>
         </div>
       </div>
       <div class="video-modal-footer"><span>Client booking → self-service → staff portal → inventory → payment → dashboard</span><a id="video-external" href="#" target="_blank" rel="noopener" hidden>Open video in a new tab ↗</a></div>
